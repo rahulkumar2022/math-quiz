@@ -1,0 +1,102 @@
+<resources>
+    <string name="app_name">Math Quiz</string>
+    
+    <!-- General -->
+    <string name="welcome">Welcome to Math Quiz!</string>
+    <string name="get_started">Get Started</string>
+    <string name="start_quiz">Start Quiz</string>
+    <string name="retry">Retry</string>
+    <string name="home">Home</string>
+    <string name="settings">Settings</string>
+    <string name="submit">Submit</string>
+    <string name="skip">Skip</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="quit">Quit</string>
+    <string name="back">Back</string>
+    <string name="share">Share Results</string>
+    
+    <!-- Onboarding -->
+    <string name="onboarding_title">Welcome to Math Quiz!</string>
+    <string name="onboarding_subtitle">Test your arithmetic skills</string>
+    <string name="onboarding_feature_1_title">10 Questions per Round</string>
+    <string name="onboarding_feature_1_desc">Answer addition, subtraction, multiplication, and division questions</string>
+    <string name="onboarding_feature_2_title">Timed Challenge</string>
+    <string name="onboarding_feature_2_desc">Beat the clock! Each question has a countdown timer</string>
+    <string name="onboarding_feature_3_title">Track Your Progress</string>
+    <string name="onboarding_feature_3_desc">View your best scores and improve over time</string>
+    
+    <!-- Home Screen -->
+    <string name="best_scores">Best Scores</string>
+    <string name="current_settings">Current Settings</string>
+    <string name="difficulty_label">Difficulty: %s</string>
+    <string name="operations_label">Operations: %s</string>
+    <string name="time_per_question_label">Time per question: %ds</string>
+    <string name="theme_label">Theme: %s</string>
+    
+    <!-- Quiz Screen -->
+    <string name="quiz_paused">Quiz Paused</string>
+    <string name="quiz_paused_message">Take a break! Resume when you\'re ready.</string>
+    <string name="score_label">Score</string>
+    <string name="your_answer">Your Answer</string>
+    <string name="seconds">seconds</string>
+    <string name="question_number" formatted="false">%d/%d</string>
+    
+    <!-- Results Screen -->
+    <string name="quiz_results">Quiz Results</string>
+    <string name="correct_answers">Correct Answers</string>
+    <string name="accuracy">Accuracy</string>
+    <string name="time">Time</string>
+    <string name="question_breakdown">Question Breakdown</string>
+    <string name="question_num">Question %d</string>
+    <string name="user_answer">Your Answer</string>
+    <string name="correct_answer">Correct Answer</string>
+    <string name="no_answer">No answer</string>
+    <string name="share_score" formatted="false">I scored %d/%d (%d%%) in Math Quiz! 🎯</string>
+    
+    <!-- Settings Screen -->
+    <string name="difficulty">Difficulty</string>
+    <string name="time_per_question">Time per Question</string>
+    <string name="enabled_operations">Enabled Operations</string>
+    <string name="division_mode">Division Mode</string>
+    <string name="division_mode_integer">Integer Only</string>
+    <string name="division_mode_decimal">Allow Decimals</string>
+    <string name="division_mode_integer_desc">Division questions will have exact whole number answers</string>
+    <string name="division_mode_decimal_desc">Division questions may have decimal answers (rounded to 2 places)</string>
+    <string name="theme">Theme</string>
+    <string name="feedback">Feedback</string>
+    <string name="sound_effects">Sound Effects</string>
+    <string name="vibration">Vibration</string>
+    
+    <!-- Difficulty Levels -->
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_normal">Normal</string>
+    <string name="difficulty_hard">Hard</string>
+    
+    <!-- Operations -->
+    <string name="operation_addition">Addition</string>
+    <string name="operation_subtraction">Subtraction</string>
+    <string name="operation_multiplication">Multiplication</string>
+    <string name="operation_division">Division</string>
+    
+    <!-- Themes -->
+    <string name="theme_default">Default</string>
+    <string name="theme_pastel">Pastel</string>
+    <string name="theme_high_contrast">High Contrast</string>
+    
+    <!-- Best Scores -->
+    <string name="best_scores_history">Best Scores &amp; History</string>
+    <string name="recent_history">Recent History</string>
+    <string name="no_history">No quiz history yet.\nStart a quiz to see your results here!</string>
+    <string name="accuracy_percent">%d%% accuracy</string>
+    
+    <!-- Content Descriptions (for accessibility) -->
+    <string name="cd_settings">Settings</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_pause">Pause quiz</string>
+    <string name="cd_resume">Resume quiz</string>
+    <string name="cd_correct">Correct answer</string>
+    <string name="cd_incorrect">Incorrect answer</string>
+    <string name="cd_trophy">Trophy icon</string>
+    <string name="cd_timer">Timer</string>
+</resources>
